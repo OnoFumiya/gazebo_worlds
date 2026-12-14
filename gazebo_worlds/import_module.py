@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+
+from gazebo_worlds.import_module import ....

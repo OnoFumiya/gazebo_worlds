@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="symple_test_floor">
+    <static>true</static>
+    <link name="link">
+      <collision name="floor">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>5.5 7.0</size>
+          </plane>
+        </geometry>
+
+        <surface>
+          <contact>
+            <collide_bitmask>0xffff</collide_bitmask>
+          </contact>
+
+          <friction>
+            <ode>
+              <mu>100</mu>
+              <mu2>50</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+
+      <visual name="floor_v">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>5.5 7.0</size>
+          </plane>
+        </geometry>
+
+        <material>
+          <diffuse>1.0 1.0 1.0 </diffuse>
+          <specular>1.0 1.0 1.0 </specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://symple_test/floor/materials/photos_2015_09_18_fst_765b3qqmm4v.jpg</albedo_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

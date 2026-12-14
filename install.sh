@@ -4,6 +4,8 @@ echo "╔══╣ Setup: Gazebo Worlds (STARTING) ╠══╗"
 sudo apt update
 sudo apt install ros-$ROS_DISTRO-xacro
 
+pip3 install open3d scipy "numpy<2.0" --break-system-packages
+
 DIR=$(pwd)
 cd ..
 

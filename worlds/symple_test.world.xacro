@@ -1,0 +1,215 @@
+<?xml version="1.0" ?>
+<sdf version="1.8" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- TODO: allow xacro -->
+  <xacro:arg name="fast_physics" default="true" />
+  <xacro:arg name="trofast_knob" default="true" />
+  <xacro:arg name="highrtf" default="false" />
+
+  <world name='symple_test'>
+    <plugin
+        filename="gz-sim-physics-system"
+        name="gz::sim::systems::Physics">
+    </plugin>
+
+    <plugin
+        filename="gz-sim-user-commands-system"
+        name="gz::sim::systems::UserCommands">
+    </plugin>
+
+    <plugin
+        filename="gz-sim-scene-broadcaster-system"
+        name="gz::sim::systems::SceneBroadcaster">
+    </plugin>
+
+    <plugin
+        filename="gz-sim-sensors-system"
+        name="gz::sim::systems::Sensors">
+    </plugin>
+
+    <physics name="1ms" type="ignored">
+        <max_step_size>0.001</max_step_size>
+        <real_time_factor>1.0</real_time_factor>
+    </physics>
+    
+    <!--light-->
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose relative_to=''>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+          <range>1000</range>
+          <constant>0.9</constant>
+          <linear>0.01</linear>
+          <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <!--gravity-->
+    <gravity>0 0 -9.8</gravity>
+
+    <!-- Import models -->
+    <!-- Global Models -->
+    <include>
+      <name>symple_test_floor</name>
+      <static>1</static>
+      <uri>model://symple_test_floor</uri>
+      <pose relative_to=''>0 0 0 0 0 0</pose>
+    </include>
+
+    <include>
+      <name>symple_test_frame</name>
+      <static>1</static>
+      <uri>model://symple_test_frame</uri>
+      <pose relative_to=''>0 0 0 0 0 0</pose>
+    </include>
+    <!-- Global Models -->
+
+
+    <!-- Living Room -->
+    <include>
+      <name>long_table</name>
+      <uri>model://long_table</uri>
+      <static>1</static>
+      <pose relative_to=''>-4.02 0.4 0 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>counter</name>
+      <uri>model://long_table</uri>
+      <static>1</static>
+      <pose relative_to=''>3.25 -3.5 0 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>tall_table</name>
+      <uri>model://tall_table</uri>
+      <static>1</static>
+      <pose relative_to=''>0.75 -0.5 0 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>trash_box</name>
+      <uri>model://trash_box</uri>
+      <static>1</static>
+      <pose relative_to=''>4.5 -3.5 0 0 0 -1.57</pose>
+    </include>
+
+    <include>
+      <name>kachaka_shelf_left</name>
+      <uri>model://kachaka_shelf</uri>
+      <static>1</static>
+      <pose relative_to=''>1.75 -3.5 0.0 0.0 0.0 -1.57</pose>
+    </include>
+
+    <include>
+      <name>kachaka_shelf_right</name>
+      <uri>model://kachaka_shelf</uri>
+      <static>1</static>
+      <pose relative_to=''>1.0 -3.5 0.0 0.0 0.0 -1.57</pose>
+    </include>
+    <!-- Living Room -->
+
+
+    <!-- Study Room -->
+    <include>
+      <name>chair_left</name>
+      <uri>model://chair</uri>
+      <static>1</static>
+      <pose relative_to=''>1.75 3.5 0.0 0.0 0.0 -1.57</pose>
+    </include>
+
+    <include>
+      <name>chair_right</name>
+      <uri>model://chair</uri>
+      <static>1</static>
+      <pose relative_to=''>0.75 3.5 0.0 0.0 0.0 -1.57</pose>
+    </include>
+
+    <include>
+      <name>shelf</name>
+      <uri>model://shelf</uri>
+      <static>1</static>
+      <pose relative_to=''>-1.61 3.5 0.0 0.0 0.0 1.57</pose>
+    </include>
+    <!-- Study Room -->
+
+
+    <!-- Dining Room -->
+    <include>
+      <name>dining_table</name>
+      <uri>model://dining_table</uri>
+      <static>1</static>
+      <pose relative_to=''>-2.0 -2.25 0.0 0.0 0.0 0.0</pose>
+    </include>
+
+    <include>
+      <name>couch_left</name>
+      <uri>model://sofa</uri>
+      <static>1</static>
+      <pose relative_to=''>-3.35 -2.75 0.0 0.0 0.0 0.0</pose>
+    </include>
+
+    <include>
+      <name>couch_right</name>
+      <uri>model://sofa</uri>
+      <static>1</static>
+      <pose relative_to=''>-3.35 -1.75 0.0 0.0 0.0 0.0</pose>
+    </include>
+    <!-- Dining Room -->
+
+
+    <!-- Bed Room -->
+    <include>
+      <name>bed</name>
+      <uri>model://bed</uri>
+      <static>1</static>
+      <pose relative_to=''>-3.9 3.25 0.0 0.0 0.0 1.57</pose>
+    </include>
+    <!-- Bed Room -->
+
+    <include>
+      <name>cheez-it</name>
+      <uri>model://ycb/food/cheez-it</uri>
+      <static>0</static>
+      <pose relative_to=''>-4.02 0.28 0.4 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>spam</name>
+      <uri>model://ycb/food/spam</uri>
+      <static>0</static>
+      <pose relative_to=''>-1.54 3.52 0.31 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>apple</name>
+      <uri>model://ycb/fruit/apple</uri>
+      <static>0</static>
+      <pose relative_to=''>-3.71 0.39 0.40 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>banana</name>
+      <uri>model://ycb/fruit/banana</uri>
+      <static>0</static>
+      <pose relative_to=''>-1.69 3.52 0.61 0 0 1.57</pose>
+    </include>
+  
+    <include>
+      <name>bowl</name>
+      <uri>model://ycb/kitchen_item/bowl</uri>
+      <static>0</static>
+      <pose relative_to=''>-1.53 3.40 0.91 0 0 1.57</pose>
+    </include>
+
+    <include>
+      <name>mug</name>
+      <uri>model://ycb/kitchen_item/mug</uri>
+      <static>0</static>
+      <pose relative_to=''>-4.44 0.52 0.40 0 0 1.57</pose>
+    </include>
+
+  </world>
+</sdf>

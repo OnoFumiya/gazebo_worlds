@@ -9,7 +9,7 @@
         <geometry>
           <mesh>
             <uri>model://bed/meshes/bed_collision.DAE</uri>
-            <scale>0.5 1.0 1.0</scale>
+            <scale>0.75 1.0 1.0</scale>
           </mesh>
         </geometry>
       </collision>
@@ -17,7 +17,7 @@
 	    <geometry>
           <mesh>
             <uri>model://bed/meshes/bed_visual.DAE</uri>
-            <scale>0.75 1.0 0.8</scale>
+            <scale>0.75 1.0 1.0</scale>
           </mesh>
         </geometry>
       <meta> <layer> 1 </layer></meta>
