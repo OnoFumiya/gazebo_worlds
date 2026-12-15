@@ -24,6 +24,7 @@ install(DIRECTORY
 
 install(PROGRAMS
   scripts/sdf_to_pcd.py
+  scripts/sdf_to_robot_model.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

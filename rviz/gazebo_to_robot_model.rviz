@@ -1,0 +1,708 @@
+Panels:
+  - Class: rviz_common/Displays
+    Help Height: 78
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /Status1
+      Splitter Ratio: 0.5970588326454163
+    Tree Height: 377
+  - Class: rviz_common/Selection
+    Name: Selection
+  - Class: rviz_common/Tool Properties
+    Expanded:
+      - /2D Goal Pose1
+      - /Publish Point1
+    Name: Tool Properties
+    Splitter Ratio: 0.5886790156364441
+  - Class: rviz_common/Views
+    Expanded:
+      - /Current View1
+    Name: Views
+    Splitter Ratio: 0.5
+  - Class: rviz_common/Time
+    Experimental: false
+    Name: Time
+    SyncMode: 0
+    SyncSource: ""
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Line Style:
+        Line Width: 0.029999999329447746
+        Value: Lines
+      Name: Grid
+      Normal Cell Count: 0
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Plane: XY
+      Plane Cell Count: 10
+      Reference Frame: <Fixed Frame>
+      Value: true
+    - Alpha: 1
+      Class: rviz_default_plugins/RobotModel
+      Collision Enabled: false
+      Description File: ""
+      Description Source: Topic
+      Description Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /environment_description
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        bed_link_visual_109:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_chair_back_v_87:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_leg_left_back_v_83:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_leg_left_front_v_84:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_leg_right_back_v_85:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_leg_right_front_v_86:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_left_link_top_v_82:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_chair_back_v_93:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_leg_left_back_v_89:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_leg_left_front_v_90:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_leg_right_back_v_91:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_leg_right_front_v_92:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        chair_right_link_top_v_88:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        couch_left_link_visual_107:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        couch_right_link_visual_108:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_bar1_v_34:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_bar2_v_35:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_bar3_v_36:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_bar4_v_37:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_bar5_v_38:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_leg1_v_28:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_leg2_v_29:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_leg3_v_30:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_leg4_v_31:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_side_panel1_v_32:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_side_panel2_v_33:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        counter_link_top_v_27:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        dining_table_link_leg1_v_103:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        dining_table_link_leg2_v_104:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        dining_table_link_leg3_v_105:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        dining_table_link_leg4_v_106:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        dining_table_link_top_v_102:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        floor_plane_link_visual_1:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_pole1_v_68:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_pole2_v_69:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_pole3_v_70:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_pole4_v_71:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_shelf_base_plate_v_72:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_shelf_middle_plate_v_73:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_left_link_shelf_top_plate_v_74:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_pole1_v_75:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_pole2_v_76:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_pole3_v_77:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_pole4_v_78:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_shelf_base_plate_v_79:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_shelf_middle_plate_v_80:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        kachaka_shelf_right_link_shelf_top_plate_v_81:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_bar1_v_22:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_bar2_v_23:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_bar3_v_24:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_bar4_v_25:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_bar5_v_26:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_leg1_v_16:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_leg2_v_17:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_leg3_v_18:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_leg4_v_19:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_side_panel1_v_20:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_side_panel2_v_21:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        long_table_link_top_v_15:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_back_v_11:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_center_horizontal_v_12:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_center_vertical_back_v_14:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_center_vertical_front_v_13:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_front_v_10:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_side_left_v_8:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_inside_wall_side_right_v_9:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_back_v_7:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_front_center_v_3:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_front_left_v_2:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_front_right_v_4:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_side_left_v_6:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        rcjo2025_frame_link_wall_side_right_v_5:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_back_plate_v_101:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_bottom_v_97:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_left_side_v_95:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_plate1_v_98:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_plate2_v_99:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_plate3_v_100:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_right_side_v_96:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        shelf_link_top_v_94:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_bar1_v_46:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_bar2_v_47:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_bar3_v_48:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_bar4_v_49:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_bar5_v_50:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_leg1_v_40:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_leg2_v_41:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_leg3_v_42:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_leg4_v_43:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_side_panel1_v_44:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_side_panel2_v_45:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        tall_table_link_top_v_39:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_back_plate_v_57:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_cover_v_52:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_1_59:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_2_60:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_3_61:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_4_62:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_5_63:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_6_64:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_7_65:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_8_66:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_dummy_9_67:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_front_plate_v_58:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_left_side_low_v_53:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_left_side_upper_v_54:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_right_side_low_v_55:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_right_side_upper_v_56:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        trash_box_link_top_v_51:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        world:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+      Mass Properties:
+        Inertia: false
+        Mass: false
+      Name: RobotModel
+      TF Prefix: ""
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: dummy_base
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+      Line color: 128; 128; 0
+    - Class: rviz_default_plugins/SetInitialPose
+      Covariance x: 0.25
+      Covariance y: 0.25
+      Covariance yaw: 0.06853891909122467
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /initialpose
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /goal_pose
+    - Class: rviz_default_plugins/PublishPoint
+      Single click: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /clicked_point
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 8.208637237548828
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.05999999865889549
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Focal Point:
+        X: -1.4191539287567139
+        Y: 1.0263549089431763
+        Z: -0.6408823728561401
+      Focal Shape Fixed Size: false
+      Focal Shape Size: 0.05000000074505806
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.009999999776482582
+      Pitch: 0.6047967672348022
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+      Yaw: 2.525402545928955
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 699
+  Hide Left Dock: false
+  Hide Right Dock: false
+  QMainWindow State: 000000ff00000000fd0000000400000000000001560000021ffc0200000008fb0000001200530065006c0065006300740069006f006e00000001e10000009b0000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007302000001ed000001df00000185000000a3fb000000120056006900650077007300200054006f006f02000001df000002110000018500000122fb000000200054006f006f006c002000500072006f0070006500720074006900650073003203000002880000011d000002210000017afc0000003c0000021f000000e40100001bfa000000000100000002fb000000100044006900730070006c0061007900730100000000000001560000015600fffffffb0000000a005600690065007700730100000000ffffffff0000010000fffffffb0000002000730065006c0065006300740069006f006e00200062007500660066006500720200000138000000aa0000023a00000294fb00000014005700690064006500530074006500720065006f02000000e6000000d2000003ee0000030bfb0000000c004b0069006e0065006300740200000186000001060000030c00000261000000010000010f0000021ffc0200000002fb0000001e0054006f006f006c002000500072006f00700065007200740069006500730100000041000000780000000000000000fb0000001200530065006c0065006300740069006f006e010000025a000000b200000000000000000000000200000490000000a9fc0100000001fb0000000a00560069006500770073030000004e00000080000002e10000019700000003000005140000003efc0100000002fb0000000800540069006d00650100000000000005140000022600fffffffb0000000800540069006d00650100000000000004500000000000000000000003b80000021f00000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  Selection:
+    collapsed: false
+  Time:
+    collapsed: false
+  Tool Properties:
+    collapsed: false
+  Views:
+    collapsed: false
+  Width: 1300
+  X: 66
+  Y: 344
